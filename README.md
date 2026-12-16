@@ -103,7 +103,12 @@ The system should:
 
        Arduino button ───────► Round-start/game controller
        Keyboard test key ────► Round-start/game controller
+
+
+
 ```
+![Image Description](https://github.com/Hithisismohit/archery/blob/main/Screenshot%202026-04-15%20111918.png?raw=true)
+
 
 Keep these responsibilities separate in the code. The model should detect objects; the scoring engine should calculate points; the game controller should decide when a hit counts; and the projector renderer should display the current game state.
 
