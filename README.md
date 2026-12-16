@@ -1,3 +1,5 @@
+
+![Image Description](https://github.com/Hithisismohit/archery/blob/main/test_results/20260317_031255.jpg?raw=true)
 # AI-Powered Real-Time Archery Simulator
 
 > An end-to-end computer-vision project that detects arrow hits on a physical archery target, calculates scores, and displays results on a projector.
