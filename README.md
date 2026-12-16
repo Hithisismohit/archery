@@ -9,6 +9,8 @@ This repository documents the complete development workflow for an AI-based arch
 **Primary stack:** Python, OpenCV, Ultralytics YOLO, Arduino serial communication, and projector output.
 
 ---
+![Image Description](https://github.com/Hithisismohit/archery/blob/main/Screenshot%202026-03-18%20143458.png?raw=true)
+
 
 ## Table of Contents
 
